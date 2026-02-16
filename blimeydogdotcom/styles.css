@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+}
+
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #fff;
+}
+
+
+
+.main-scale {
+    transform: scale(0.9);
+    transform-origin: top left;
+    height: 100vh;
+}
+
+
+
+.loop-bar {
+    position: fixed;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background: #fff;
+    color: #000;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.top-bar { top: 0; }
+.bottom-bar { bottom: 0; }
+
+
+.top-bar .loop-content {
+    animation: scroll-left 18s linear infinite;
+}
+
+.bottom-bar .loop-content {
+    animation: scroll-left 27s linear infinite;
+}
+
+.loop-content {
+    display: flex;
+    width: max-content;
+}
+
+
+.loop-inner {
+    white-space: nowrap;
+    font-size: 60px;
+    font-weight: 600;   
+    line-height: 90px;
+    padding-right: 80px;
+}
+
+.loop-bar a {
+    color: #000;
+}
+
+.loop-bar a:visited {
+    color: #000;
+}
+
+
+.layout {
+    position: relative;
+    height: calc(100vh - 180px);
+    margin-top: 100px;
+}
+
+.left-mask {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 60px;
+    background: #000;
+    z-index: 4;
+}
+
+
+
+.image-area {
+    position: absolute;
+    left: 60px;
+    top: 0;
+    bottom: 0;
+    width: 40%;
+    z-index: 5;
+}
+
+.image-frame {
+    position: relative;
+    height: 100%;
+    border: 2px solid #222;
+    background: #000;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+
+
+.under-scroll {
+    position: absolute;
+    top: 120px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.under-track {
+    display: flex;
+    width: max-content;
+    animation: scroll-right 25s linear infinite;
+    font-size: 60px;
+}
+
+.under-track span {
+    padding-right: 150px;
+}
+
+
+
+.static-text {
+    position: absolute;
+    right: 80px;
+    top: 80px;
+    font-size: 48px;
+    font-weight: 700;  
+    color: red;
+    z-index: 3;
+}
+
+
+
+.bottom-overlay {
+    position: absolute;
+    left: 40px;
+    height: 90px;
+    z-index: 1001;
+}
+
+
+@keyframes scroll-left {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@keyframes scroll-right {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+}

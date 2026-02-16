@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>blimeydog</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+<div class="loop-bar top-bar">
+  <div class="loop-content">
+    <div class="loop-inner">
+      <a href="https://instagram.com/blimeydog_" target="_blank">Instagram</a> /
+      <a href="https://soundcloud.com/blimeydog" target="_blank">SoundCloud</a> /
+      <a href="https://open.spotify.com/artist/64R8IT1s2rsAjs6lVHtuVT" target="_blank">Spotify</a> /
+      <a href="https://music.apple.com/us/artist/blimeydog/1804577239" target="_blank">Apple Music</a> /
+      <a href="https://youtube.com/@blimeydog" target="_blank">YouTube</a> /
+      <a href="https://twitter.com/blimeydog" target="_blank">Twitter</a> /
+      <a href="https://discord.gg/ASwbyuxucQ" target="_blank">Discord</a> /
+    </div>
+    <div class="loop-inner">
+      <a href="https://instagram.com/blimeydog_" target="_blank">Instagram </a> /
+      <a href="https://soundcloud.com/blimeydog" target="_blank">SoundCloud </a> /
+      <a href="https://open.spotify.com/artist/64R8IT1s2rsAjs6lVHtuVT" target="_blank">Spotify</a> /
+      <a href="https://music.apple.com/us/artist/blimeydog/1804577239" target="_blank">Apple Music</a> /
+      <a href="https://youtube.com/@blimeydog" target="_blank">YouTube</a> /
+      <a href="https://twitter.com/blimeydog" target="_blank">Twitter</a> /
+      <a href="https://discord.gg/ASwbyuxucQ" target="_blank">Discord</a> /
+    </div>
+  </div>
+</div>
+
+
+<main class="main-scale">
+
+  <div class="layout">
+
+    
+    <div class="left-mask"></div>
+
+    
+    <div class="image-area">
+        <div class="image-frame">
+
+            
+            <img src="assets/door.jpg" class="slide active">
+            <img src="assets/door2.jpg" class="slide">
+            <img src="assets/door3.jpg" class="slide">
+
+
+
+        </div>
+    </div>
+
+    
+    <div class="under-scroll">
+        <div class="under-track">
+            <span>blimeydog.com</span>
+            <span>blimeydog.com</span>
+            <span>blimeydog.com</span>
+            <span>blimeydog.com</span>            <span>blimeydog.com</span>
+            <span>blimeydog.com</span>
+            <span>blimeydog.com</span>
+            <span>blimeydog.com</span>
+        </div>
+    </div>
+
+
+    <div class="static-text">
+ 
+    </div>
+
+  </div>
+
+</main>
+
+
+
+
+<div class="loop-bar bottom-bar">
+
+  <img src="" class="bottom-overlay">
+
+  <div class="loop-content">
+    <div class="loop-inner">
+      KEEP GOING DONT STOP — BLIMEYDOG — KEEP GOING DONT STOP —
+    </div>
+    <div class="loop-inner">
+      KEEP GOING DONT STOP — BLIMEYDOG — KEEP GOING DONT STOP —
+    </div>
+  </div>
+</div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let current = 0;
+
+setInterval(() => {
+    slides[current].classList.remove("active");
+    current = (current + 1) % slides.length;
+    slides[current].classList.add("active");
+}, 4000);
+</script>
+
+
+</body>
+</html>
